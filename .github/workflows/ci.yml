@@ -90,7 +90,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Setup Terragrunt
-        uses: dceoy/setup-terragrunt@1cbef4029fa29d03260e3572cd1df1d45fd3f290  # v2
+        uses: dceoy/setup-terragrunt@06beff886a867a93a2db8af2ae93421e725a614d  # v2
   github-major-version-tag:
     if: >
       (github.event_name == 'release' && github.event.action == 'released')
