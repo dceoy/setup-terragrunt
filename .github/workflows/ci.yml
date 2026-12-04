@@ -77,7 +77,7 @@ jobs:
       contents: read
       actions: read
       security-events: write
-    uses: dceoy/gha-for-devops/.github/workflows/github-actions-lint-and-scan.yml@2aa5954c98a14b2db3a0bfd9e93807d4b7fdd4dd  # v2.3.7
+    uses: dceoy/gha-for-devops/.github/workflows/github-actions-lint-and-scan.yml@cef3c9ee2b7df60e11782b680a42bcdcc85cd7c3  # v2.3.8
     with:
       search-path: .github/workflows
       actionlint-extra-ignore-regex: 'specifying action "\$/" in invalid format because ref is missing'
@@ -97,7 +97,7 @@ jobs:
       || github.event_name == 'workflow_dispatch'
     permissions:
       contents: write
-    uses: dceoy/gha-for-devops/.github/workflows/github-major-version-tag.yml@2aa5954c98a14b2db3a0bfd9e93807d4b7fdd4dd  # v2.3.7
+    uses: dceoy/gha-for-devops/.github/workflows/github-major-version-tag.yml@cef3c9ee2b7df60e11782b680a42bcdcc85cd7c3  # v2.3.8
   dependabot-auto-merge:
     if: >
       github.event_name == 'pull_request' && github.event.pull_request.user.login == 'dependabot[bot]'
@@ -111,6 +111,6 @@ jobs:
       actions: read
       checks: read
       statuses: read
-    uses: dceoy/gha-for-devops/.github/workflows/dependabot-auto-merge.yml@2aa5954c98a14b2db3a0bfd9e93807d4b7fdd4dd  # v2.3.7
+    uses: dceoy/gha-for-devops/.github/workflows/dependabot-auto-merge.yml@cef3c9ee2b7df60e11782b680a42bcdcc85cd7c3  # v2.3.8
     with:
       unconditional: true
